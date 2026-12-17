@@ -2,22 +2,32 @@
 
 public partial class MainPage : ContentPage
 {
-	int count = 0;
-
 	public MainPage()
 	{
 		InitializeComponent();
-	}
 
-	private void OnCounterClicked(object? sender, EventArgs e)
-	{
-		count++;
-
-		if (count == 1)
-			CounterBtn.Text = $"Clicked {count} time";
-		else
-			CounterBtn.Text = $"Clicked {count} times";
-
-		SemanticScreenReader.Announce(CounterBtn.Text);
+		TheList.ItemsSource=new List<string>()
+		{
+			"Item 1",
+			"Item 2",
+			"Item 3",
+			"Item 4",
+			"Item 5",
+			"Item 6",
+			"Item 7",
+			"Item 8",
+			"Item 9",
+			"Item 10",
+			"Item 1",
+			"Item 2",
+			"Item 3",
+			"Item 4",
+			"Item 5",
+			"Item 6",
+			"Item 7",
+			"Item 8",
+			"Item 9",
+			"Item 10",
+		};
 	}
 }
